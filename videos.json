@@ -1,0 +1,39 @@
+[
+    {
+        "categoria": "laravel",
+        "titulo": "Descubre todo sobre el ChatGPT",
+        "canal": "Alura Latam",
+        "fecha": "hace 2 semanas",
+        "favorito": true,
+        "url": "https://www.youtube.com/embed/PwheldW6V98",
+        "imagen": "./img/videos/Ellipse 11.png"
+    },
+    {
+        "categoria": "anime",
+        "titulo": "Top Animes 2025",
+        "canal": "Anime TV",
+        "fecha": "hace 1 semana",
+        "favorito": false,
+        "url": "https://www.youtube.com/embed/xxxxx",
+        "imagen": "./img/videos/Ellipse 11.png"
+    },
+    {
+        "categoria": "musica",
+        "titulo": "Imagine Dragons Live",
+        "canal": "Music Channel",
+        "fecha": "hace 3 días",
+        "favorito": true,
+        "url": "https://www.youtube.com/embed/xxxxx",
+        "imagen": "./img/videos/Ellipse 11.png"
+    },
+    {
+        "categoria": "videojuegos",
+        "titulo": "God Of War Ragnarok",
+        "canal": "Gaming TV",
+
+        "fecha": "hace 5 días",
+        "favorito": false,
+        "url": "https://www.youtube.com/embed/xxxxx",
+        "imagen": "./img/videos/Ellipse 11.png"
+    }
+]
