@@ -14,7 +14,7 @@ body {
     background-color: var(--azul-claro);
     position: relative;
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
     overflow: auto;
     font-size: 14px;
     color: white;
@@ -275,7 +275,7 @@ body {
 
 .videos__container {
     color: black;
-    padding: 153px 20px 10px 20px;
+    padding: 153px 20px 120px 20px;
     
 }
 
@@ -299,7 +299,8 @@ body {
 
 .rodapie__container {
     width: 100%;
-    height: 875px;
+    min-height: 220px;
+    padding: 20px 20px 100px;
     color: var(--gris-texto);
     line-height: 1.5;
     font-size: 16px;
@@ -315,7 +316,7 @@ body {
 @media(min-width: 834px) {
 
     body {
-        height: 100vh;
+        min-height: 100vh;
     }
 
     /* ESTILOS DO MENU LATERAL */
@@ -338,13 +339,13 @@ body {
         border-top: var(--azul-medio) 1px solid;
         border-bottom: var(--azul-medio) 1px solid;
         width: auto;
-        left: 82px;
+        left: 130px;
     }
 
     /*ESTILOS DE LA SECCIÓN VÍDEOS */
 
     .videos__container {
-        padding-left: 90px;
+        padding-left: 130px;
         padding-right: 17px;
     }
 
@@ -355,8 +356,8 @@ body {
     /* ESTILOS RODAPIÉ */
 
     .rodapie__container {
-        height: 420px;
-        padding-left: 74px;
+
+        padding-left: 130px;
     }
 
 }
@@ -386,7 +387,6 @@ body {
 
     .rodapie__container {
         padding-left: 240px;
-        height: 225px;
     }
 
 }

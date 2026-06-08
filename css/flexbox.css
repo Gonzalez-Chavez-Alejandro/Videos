@@ -142,10 +142,13 @@
 }
 
 .descripcion-video img {
-    margin-right: 1rem;
+    margin-right: 0.75rem;
     flex-shrink: 0;
-    /*  Evita que la imagen se reduzca */
-
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
 }
 
 .detalles__video {
@@ -177,7 +180,16 @@
 
     /*rodapie*/
     .rodapie__container {
+        flex-flow: row wrap;
         justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .rodapie__container > section {
+        flex: 1 1 220px;
+        min-width: 220px;
+        max-width: 25%;
+        padding: 0 12px;
     }
 
     /*Menu*/
